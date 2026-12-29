@@ -8,7 +8,29 @@ Installe les maps custom de Rocket League et les synchronise avec tes potes, pou
 
 ## [Télécharger RLMapSync.exe](https://github.com/thesmartnath095/rl-map-sync/releases/latest/download/RLMapSync.exe)
 
-Rien à installer : lance le fichier. L'appli n'est pas signée, donc Windows peut afficher un avertissement.
+Rien à installer : lance le fichier.
+
+### Windows affiche un avertissement ?
+
+L'appli n'est pas signée, donc Windows peut afficher « Windows a protégé votre ordinateur » au premier lancement. Télécharge-la seulement depuis cette page, puis :
+
+1. Fais un clic droit sur `RLMapSync.exe`, puis **Propriétés**.
+2. En bas, coche **Débloquer**, puis clique sur **OK**.
+3. Lance l'appli.
+
+Tu peux aussi cliquer sur **Informations complémentaires**, puis **Exécuter quand même**, dans l'avertissement.
+
+Si ton antivirus supprime le fichier ou affiche un nom de menace, ne force pas : préviens l'auteur avec le nom de l'antivirus et le message.
+
+**English:** the app is not signed, so Windows may show "Windows protected your PC" the first time. Download it only from this page, then:
+
+1. Right-click `RLMapSync.exe` and choose **Properties**.
+2. At the bottom, tick **Unblock**, then click **OK**.
+3. Run the app.
+
+You can also click **More info**, then **Run anyway**, in the warning.
+
+If your antivirus deletes the file or names a threat, do not force it: tell the author which antivirus you use and what it says.
 
 ![Fenêtre principale](docs/app.png)
 
