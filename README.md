@@ -45,13 +45,14 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 - **Amis** : ta liste sous ton profil, avec « Inviter » en un clic, sans code. Un seul réseau créé par personne.
 - **Réglages conseillés** : selon la map, ta dernière partie dessus, les conseils de son auteur ou une idée par type de map.
 - **Mutateurs en pleine partie** : boost, gravité, balle, durée, score et plus changent en direct ; pour le reste, l'appli propose de relancer la map.
-- **Mise à jour en un clic** : l'appli cherche les nouvelles versions toute seule, vérifie le fichier et redémarre. Une version dépassée est bloquée, jamais en pleine partie.
+- **Mise à jour en un clic** : l'appli cherche les nouvelles versions toute seule, ou quand tu cliques sur « Vérifier les mises à jour ». Pas besoin de revenir ici : elle télécharge, vérifie le fichier et redémarre. Une version dépassée est bloquée, jamais en pleine partie.
 - **Parties en ligne** : ouvre ta partie à tous, ou rejoins celle de quelqu'un depuis la liste.
 - **Appeler mes potes** : quand tu lances une map, tes potes connectés voient une fenêtre pour te rejoindre en un clic.
 - **Rejoindre sans avoir la map** : clique sur un pote du réseau. L'appli prend les maps qui manquent sur modifyapp.com, relance le jeu et rejoint. Elle suit aussi l'hôte quand il change de map.
 - **1 à 20 balles** : au-delà des choix du jeu (2, 4, 6), l'appli pose un petit plugin BakkesMod, `rlmapsync.dll`. Seul l'hôte en a besoin.
 - **File d'attente** : la map suivante se lance à la fin de la partie.
 - **Raccourci en jeu** : F7 affiche l'appli par-dessus Rocket League (en mode « Sans bordure »).
+- **Chercher dans tes maps** : une barre au-dessus de la liste (Ctrl+F) filtre pendant que tu écris.
 - **Vignettes ou liste** : tes maps et la recherche s'affichent avec leurs images, ou en liste.
 - **Maps Steam** : les maps workshop de ton compte Steam apparaissent toutes seules, et s'ajoutent au jeu en un clic. Tes potes les reçoivent si elles sont aussi sur modifyapp.com.
 - **Glisser-déposer** : installe un `.zip`, `.udk` ou `.upk`.
