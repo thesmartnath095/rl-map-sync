@@ -37,7 +37,7 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 ## Ce qu'elle fait
 
 - **Chercher une map** : recherche et installe depuis [modifyapp.com](https://modifyapp.com/rocket-league/maps).
-- **Partager des maps** : après un seul échange de code, vos applis se retrouvent. Les maps manquantes viennent de modifyapp.com, ou du PC de ton pote si tu es d'accord.
+- **Partager des maps** : après un seul échange de code, vos applis se retrouvent. Les maps manquantes viennent de modifyapp.com, jamais du PC d'un autre joueur.
 - **Créer une partie** personnalisée sur une map workshop ou un stade du jeu : mode, mutateurs et préréglages restent affichés à droite de tes maps. Rocket Plugin devient facultatif.
 - **Rejoindre** un pote en deux clics, à travers BakkesMod.
 - **Réseau entre potes**, en bas de la fenêtre : crée un réseau, donne son code, et vois qui est connecté (9 personnes au plus). Un VPN pour Rocket League, sans rien à installer.
@@ -48,12 +48,12 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 - **Mise à jour en un clic** : l'appli cherche les nouvelles versions toute seule, vérifie le fichier et redémarre. Une version dépassée est bloquée, jamais en pleine partie.
 - **Parties en ligne** : ouvre ta partie à tous, ou rejoins celle de quelqu'un depuis la liste.
 - **Appeler mes potes** : quand tu lances une map, tes potes connectés voient une fenêtre pour te rejoindre en un clic.
-- **Rejoindre sans avoir la map** : clique sur un pote du réseau. L'appli prend les maps qui manquent sur modifyapp.com (ou chez l'hôte, avec ton accord), relance le jeu et rejoint. Elle suit aussi l'hôte quand il change de map.
+- **Rejoindre sans avoir la map** : clique sur un pote du réseau. L'appli prend les maps qui manquent sur modifyapp.com, relance le jeu et rejoint. Elle suit aussi l'hôte quand il change de map.
 - **1 à 20 balles** : au-delà des choix du jeu (2, 4, 6), l'appli pose un petit plugin BakkesMod, `rlmapsync.dll`. Seul l'hôte en a besoin.
 - **File d'attente** : la map suivante se lance à la fin de la partie.
 - **Raccourci en jeu** : F7 affiche l'appli par-dessus Rocket League (en mode « Sans bordure »).
 - **Vignettes ou liste** : tes maps et la recherche s'affichent avec leurs images, ou en liste.
-- **Maps Steam** : les maps workshop de ton compte Steam apparaissent toutes seules, et s'ajoutent au jeu en un clic. Tes potes peuvent les récupérer, même sur Epic.
+- **Maps Steam** : les maps workshop de ton compte Steam apparaissent toutes seules, et s'ajoutent au jeu en un clic. Tes potes les reçoivent si elles sont aussi sur modifyapp.com.
 - **Glisser-déposer** : installe un `.zip`, `.udk` ou `.upk`.
 - **Réparer les maps** : crée les copies qui manquent pour pouvoir rejoindre, et retire celles en trop.
 - **Problème de connexion** : lit les logs du jeu et explique pourquoi la connexion a échoué.
@@ -84,8 +84,8 @@ L'appli passe par l'accès RCON de BakkesMod, local et protégé par mot de pass
 
 - Le partage utilise le port TCP 7791, en lecture seule, sur réseau local ou VPN. Les autres adresses Internet sont refusées.
 - Partie publique : le serveur montre à tous ton pseudo, ta map et le nombre de joueurs. L'hôte et chaque joueur peuvent voir leurs adresses Internet. Un inconnu n'atteint que le port du jeu : ni tes maps, ni tes réseaux, ni les autres joueurs. Une map manquante vient seulement de modifyapp.com.
-- Réseau entre potes : les PC se parlent directement, avec chiffrement (AES-128 et HMAC-SHA256). Un petit serveur (Cloudflare Workers) les met en contact et relaie les paquets si une box bloque. Il voit les adresses Internet et une empreinte du code, jamais le code ni le contenu. Les membres voient ton pseudo, ton adresse Internet et la liste de tes maps, qu'ils peuvent copier sans code. Seuls le port du jeu (UDP 7777) et le partage de maps leur sont accessibles.
-- Un pote enregistré voit ton pseudo et la liste de tes maps, celles de Steam comprises. Sur réseau local ou VPN, les transferts ne sont pas chiffrés par l'appli.
+- Réseau entre potes : les PC se parlent directement, avec chiffrement (AES-128 et HMAC-SHA256). Un petit serveur (Cloudflare Workers) les met en contact et relaie les paquets si une box bloque. Il voit les adresses Internet et une empreinte du code, jamais le code ni le contenu. Les membres voient ton pseudo, ton adresse Internet et la liste de tes maps. Seuls le port du jeu (UDP 7777) et cette liste leur sont accessibles. Aucun fichier ne passe d'un PC à l'autre.
+- Un pote enregistré voit ton pseudo et la liste de tes maps, celles de Steam comprises. Sur réseau local ou VPN, cette liste n'est pas chiffrée par l'appli.
 - La liaison directe est chiffrée et authentifiée avec le secret du code de réseau (AES-CTR et HMAC-SHA256). Ce protocole est fait maison et n'a pas été audité. Donne les codes de réseau et d'ami seulement à tes potes.
 - L'appli contacte modifyapp.com pour la recherche, les téléchargements et les images, et GitHub au démarrage pour les mises à jour. La liaison directe demande ton adresse publique aux serveurs STUN de Google et Cloudflare. Aucune statistique n'est collectée.
 - Les réglages sont dans `%LocalAppData%\RlMapSync`.
