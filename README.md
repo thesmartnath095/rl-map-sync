@@ -49,12 +49,12 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 - **Amis** : ta liste sous ton profil, avec « Inviter » en un clic, sans code. Un seul réseau créé par personne.
 - **Réglages conseillés** : selon la map, ta dernière partie dessus, les conseils de son auteur ou une idée par type de map.
 - **Mutateurs en pleine partie** : boost, gravité, balle, durée, score et plus changent en direct ; pour le reste, l'appli propose de relancer la map.
-- **Mise à jour en un clic** : l'appli cherche les nouvelles versions toute seule, ou quand tu cliques sur « Vérifier les mises à jour ». Pas besoin de revenir ici : elle télécharge, vérifie le fichier et redémarre. Une version dépassée est bloquée, jamais en pleine partie.
+- **Mise à jour en un clic** : l'appli cherche les nouvelles versions toute seule, ou quand tu cliques sur « Chercher une mise à jour ». Pas besoin de revenir ici : elle télécharge, vérifie le fichier et redémarre. Une version dépassée est bloquée, jamais en pleine partie.
 - **Parties en ligne** : ouvre ta partie à tous, ou rejoins celle de quelqu'un depuis la liste.
 - **Appeler mes potes** : quand tu lances une map, tes potes connectés voient une fenêtre pour te rejoindre en un clic.
 - **Rejoindre sans avoir la map** : clique sur un pote du réseau. L'appli prend les maps qui manquent sur modifyapp.com, relance le jeu et rejoint. Elle suit aussi l'hôte quand il change de map.
 - **1 à 20 balles** : au-delà des choix du jeu (2, 4, 6), l'appli pose un petit plugin BakkesMod, `rlmapsync.dll`. Seul l'hôte en a besoin.
-- **File d'attente** : la map suivante se lance à la fin de la partie. Les autres membres du réseau peuvent télécharger d'un clic toutes les maps de la file du host.
+- **File d'attente** : la map suivante se lance à la fin de la partie. L'onglet « File » permet de changer l'ordre, d'ajouter, de retirer et de modifier les mutateurs de chaque map. Les autres membres du réseau peuvent télécharger d'un clic toutes les maps de la file du host.
 - **Raccourci en jeu** : F7 affiche l'appli par-dessus Rocket League (en mode « Sans bordure »).
 - **Mutateurs par équipe** : F8 dans le jeu, même en plein écran, ouvre un petit menu par-dessus la partie. Boost, puissance du boost, taille des voitures et force de frappe se règlent séparément pour les bleus et les orange (hôte seulement).
 - **Chercher dans tes maps** : une barre au-dessus de la liste (Ctrl+F) filtre pendant que tu écris.
