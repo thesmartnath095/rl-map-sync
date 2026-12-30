@@ -36,12 +36,16 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 
 ## Ce qu'elle fait
 
-- **Chercher une map** : recherche et installe depuis [modifyapp.com](https://modifyapp.com/rocket-league/maps).
+- **Télécharger une map** : recherche et installe depuis [modifyapp.com](https://modifyapp.com/rocket-league/maps).
 - **Partager des maps** : après un seul échange de code, vos applis se retrouvent. Les maps manquantes viennent de modifyapp.com, jamais du PC d'un autre joueur.
 - **Créer une partie** personnalisée sur une map workshop ou un stade du jeu : mode, mutateurs et préréglages restent affichés à droite de tes maps. Rocket Plugin devient facultatif.
 - **Rejoindre** un pote en deux clics, à travers BakkesMod.
 - **Réseau entre potes**, en bas de la fenêtre : crée un réseau, donne son code, et vois qui est connecté (9 personnes au plus). Un VPN pour Rocket League, sans rien à installer.
+- **Hosts** : dans un réseau, seuls les hosts peuvent héberger. Le créateur en nomme d'autres avec « + host » ; s'il part, le rôle passe tout seul à un autre membre. Il peut aussi exclure quelqu'un : le code du réseau change, et les autres reçoivent le nouveau tout seuls.
 - **Connexion au choix** : lien direct entre vos PC (par défaut), par notre serveur Cloudflare si une box bloque, ou même Wi-Fi / VPN sans aucun serveur. L'appli ne change jamais toute seule.
+- **Même version pour tous** : l'appli refuse de rejoindre une partie si vos versions sont différentes, et dit qui doit se mettre à jour.
+- **Textures du workshop** : si elles manquent, l'appli propose de les installer depuis modifyapp.com. Chaque fichier est vérifié, et rien n'est remplacé.
+- **Codes d'ami courts** : 8 chiffres, valables une fois pendant 15 minutes, et tu acceptes toi-même la demande.
 - **Amis** : ta liste sous ton profil, avec « Inviter » en un clic, sans code. Un seul réseau créé par personne.
 - **Réglages conseillés** : selon la map, ta dernière partie dessus, les conseils de son auteur ou une idée par type de map.
 - **Mutateurs en pleine partie** : boost, gravité, balle, durée, score et plus changent en direct ; pour le reste, l'appli propose de relancer la map.
@@ -50,8 +54,9 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 - **Appeler mes potes** : quand tu lances une map, tes potes connectés voient une fenêtre pour te rejoindre en un clic.
 - **Rejoindre sans avoir la map** : clique sur un pote du réseau. L'appli prend les maps qui manquent sur modifyapp.com, relance le jeu et rejoint. Elle suit aussi l'hôte quand il change de map.
 - **1 à 20 balles** : au-delà des choix du jeu (2, 4, 6), l'appli pose un petit plugin BakkesMod, `rlmapsync.dll`. Seul l'hôte en a besoin.
-- **File d'attente** : la map suivante se lance à la fin de la partie.
+- **File d'attente** : la map suivante se lance à la fin de la partie. Les autres membres du réseau peuvent télécharger d'un clic toutes les maps de la file du host.
 - **Raccourci en jeu** : F7 affiche l'appli par-dessus Rocket League (en mode « Sans bordure »).
+- **Mutateurs par équipe** : F8 dans le jeu, même en plein écran, ouvre un petit menu par-dessus la partie. Boost, puissance du boost, taille des voitures et force de frappe se règlent séparément pour les bleus et les orange (hôte seulement).
 - **Chercher dans tes maps** : une barre au-dessus de la liste (Ctrl+F) filtre pendant que tu écris.
 - **Vignettes ou liste** : tes maps et la recherche s'affichent avec leurs images, ou en liste.
 - **Maps Steam** : les maps workshop de ton compte Steam apparaissent toutes seules, et s'ajoutent au jeu en un clic. Tes potes les reçoivent si elles sont aussi sur modifyapp.com.
