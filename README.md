@@ -42,7 +42,7 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 - **L'hôte décide** : lui seul choisit les maps, l'ordre et les mutateurs. Il peut passer son rôle à quelqu'un (qui pourra le lui repasser), nommer des co-hôtes ou exclure un joueur. S'il ferme son serveur, il garde son code et sa file ; si son appli se coupe, un joueur prend le relais.
 - **Rejoindre** : les serveurs de tes amis et les serveurs publics sont sur la même page. L'appli prend les maps qui manquent sur modifyapp.com, puis entre dans le match, et suit l'hôte quand il change de map.
 - **Entre amis ou public** : un inconnu ne voit que le match, ni tes maps, ni tes amis, ni les autres joueurs.
-- **Amis** : un code de 8 chiffres, valable une fois pendant 15 minutes.
+- **Amis** : un code de 8 chiffres par personne, toujours le même. Il faut encore accepter chaque demande.
 - **Même version pour tous** : l'appli refuse de rejoindre si vos versions sont différentes. Une mise à jour peut attendre, mais il la faut pour jouer en ligne.
 
 **Les matchs**
