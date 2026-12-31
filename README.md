@@ -57,6 +57,7 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 **Les maps**
 
 - **Ajouter des maps** : recherche, tri et filtres sur [modifyapp.com](https://modifyapp.com/rocket-league/maps), ou glisse un `.zip`, `.udk` ou `.upk` sur la fenêtre.
+- **Vote pour la prochaine map** : l'hôte propose les trois premières maps de sa file, chacun vote d'un clic. L'hôte peut toujours lancer sans attendre.
 - **Mes maps** : recherche (Ctrl+F), filtres par genre, favoris, images, grille ou liste. « Voir ses maps », dans la fiche d'un ami, montre celles qui te manquent et les télécharge. « Proposer à un ami » lui envoie seulement le nom de la map : son appli la télécharge sur le site.
 - **Maps Steam** : les maps de ton Workshop Steam apparaissent toutes seules, et « Réparer les maps » les ajoute au jeu.
 - **Aucun fichier ne passe d'un PC à l'autre** : les maps viennent toujours de modifyapp.com.
@@ -92,9 +93,9 @@ L'appli passe par l'accès RCON de BakkesMod, local et protégé par mot de pass
 - Serveur public : la liste montre à tous ton pseudo, le nom de ton serveur, ta map et le nombre de joueurs. L'hôte et chaque joueur peuvent voir leurs adresses Internet. Un inconnu n'atteint que le port du jeu : ni tes maps, ni tes amis, ni les autres joueurs. Une map manquante vient seulement de modifyapp.com.
 - Serveur entre amis : les PC se parlent directement, avec chiffrement (AES-128 et HMAC-SHA256). Un petit serveur (Cloudflare Workers) les met en contact ; le jeu passe directement entre vos PC. Il voit les adresses Internet et une empreinte du code, jamais le code ni le contenu. Les membres voient ton pseudo, ton adresse Internet et la liste de tes maps. Seuls le port du jeu (UDP 7777) et cette liste leur sont accessibles. Aucun fichier ne passe d'un PC à l'autre.
 - Un ami enregistré voit ton pseudo et, s'il la demande, la liste de tes maps, celles de Steam comprises. Elle est chiffrée : notre serveur ne peut pas la lire.
-- La liaison directe est chiffrée et authentifiée avec le secret du code de réseau (AES-CTR et HMAC-SHA256). Ce protocole est fait maison et n'a pas été audité. Donne les codes de réseau et d'ami seulement à tes potes.
+- La liaison directe est chiffrée et authentifiée (AES-CTR et HMAC-SHA256). Sa clé vient du code de réseau et des clés des deux joueurs (ECDH P-256) : avoir le code sans être accepté ne suffit pas. Ce protocole est fait maison et n'a pas été audité. Donne les codes de réseau et d'ami seulement à tes potes.
 - L'appli contacte modifyapp.com pour la recherche, les téléchargements et les images, et GitHub au démarrage pour les mises à jour. La liaison directe demande ton adresse publique aux serveurs STUN de Google et Cloudflare. 
-- L'appli compte combien de personnes l'utilisent : un numéro au hasard, ta version, ta langue et ton pays, sans pseudo ni adresse Internet. Elle prévient avant le premier envoi, et ça se coupe dans **Réglages**.
+- L'appli compte combien de personnes l'utilisent : un numéro au hasard, ta version, ta langue et ton pays, sans pseudo ni adresse Internet. Pour un event, elle dit aussi une seule fois que tu l'as vu, que tu es venu et que tu es resté 10 minutes : notre serveur ne garde que des totaux. Elle prévient avant le premier envoi, et ça se coupe dans **Réglages**.
 - Un message envoyé avec **Signaler un bug ou proposer une idée** part avec ton pseudo, ta version de l'appli, celle de Windows et l'état du jeu. La fenêtre le montre avant l'envoi.
 - Les réglages sont dans `%LocalAppData%\RlMapSync`.
 
