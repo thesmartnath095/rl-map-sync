@@ -39,7 +39,7 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 **Jouer ensemble**
 
 - **Ton serveur** : crée-le en un clic, donne ton code ou appelle tes amis. Tu acceptes chaque personne qui veut entrer (9 joueurs au plus). Rien à installer d'autre, pas de VPN.
-- **L'hôte décide** : lui seul choisit les maps, l'ordre et les mutateurs. Il peut nommer d'autres hosts ou exclure quelqu'un. S'il ferme son serveur, il garde son code et sa file ; si son appli se coupe, un joueur prend le relais.
+- **L'hôte décide** : lui seul choisit les maps, l'ordre et les mutateurs. Il peut passer son rôle à quelqu'un (qui pourra le lui repasser), nommer des co-hôtes ou exclure un joueur. S'il ferme son serveur, il garde son code et sa file ; si son appli se coupe, un joueur prend le relais.
 - **Rejoindre** : les serveurs de tes amis et les serveurs publics sont sur la même page. L'appli prend les maps qui manquent sur modifyapp.com, puis entre dans le match, et suit l'hôte quand il change de map.
 - **Entre amis ou public** : un inconnu ne voit que le match, ni tes maps, ni tes amis, ni les autres joueurs.
 - **Amis** : un code de 8 chiffres, valable une fois pendant 15 minutes.
@@ -56,14 +56,14 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 **Les maps**
 
 - **Ajouter des maps** : recherche, tri et filtres sur [modifyapp.com](https://modifyapp.com/rocket-league/maps), ou glisse un `.zip`, `.udk` ou `.upk` sur la fenêtre.
-- **Mes maps** : recherche (Ctrl+F), filtres par genre, favoris, images, grille ou liste. « Proposer à un ami » lui envoie seulement le nom de la map : son appli la télécharge sur le site.
-- **Maps Steam** : les maps de ton Workshop Steam apparaissent toutes seules, et s'ajoutent au jeu en un clic.
+- **Mes maps** : recherche (Ctrl+F), filtres par genre, favoris, images, grille ou liste. « Voir ses maps », dans la fiche d'un ami, montre celles qui te manquent et les télécharge. « Proposer à un ami » lui envoie seulement le nom de la map : son appli la télécharge sur le site.
+- **Maps Steam** : les maps de ton Workshop Steam apparaissent toutes seules, et « Réparer les maps » les ajoute au jeu.
 - **Aucun fichier ne passe d'un PC à l'autre** : les maps viennent toujours de modifyapp.com.
 
 **Réglages et réparation**
 
 - « Vérifier à nouveau » contrôle le dossier du jeu, les textures, les maps, la connexion, BakkesMod et la version, avec un bouton pour réparer chaque partie.
-- **Connexion au choix** : lien direct entre vos PC (par défaut), par notre serveur Cloudflare si une box bloque, ou même Wi-Fi / VPN sans aucun serveur.
+- **Connexion au choix** : lien direct entre vos PC (par défaut), ou même Wi-Fi / VPN, sans aucun serveur, si une box bloque.
 - **La dernière connexion a échoué ?** L'appli lit le journal du jeu et explique pourquoi.
 - **Mise à jour en un clic** : elle télécharge, vérifie le fichier et redémarre.
 - **Légère** : dessinée sans la carte graphique, elle rend presque toute sa mémoire au jeu quand elle est réduite.
@@ -88,10 +88,9 @@ L'appli passe par l'accès RCON de BakkesMod, local et protégé par mot de pass
 
 ## Réseau et vie privée
 
-- Le partage utilise le port TCP 7791, en lecture seule, sur réseau local ou VPN. Les autres adresses Internet sont refusées.
 - Serveur public : la liste montre à tous ton pseudo, le nom de ton serveur, ta map et le nombre de joueurs. L'hôte et chaque joueur peuvent voir leurs adresses Internet. Un inconnu n'atteint que le port du jeu : ni tes maps, ni tes amis, ni les autres joueurs. Une map manquante vient seulement de modifyapp.com.
-- Serveur entre amis : les PC se parlent directement, avec chiffrement (AES-128 et HMAC-SHA256). Un petit serveur (Cloudflare Workers) les met en contact et relaie les paquets si une box bloque. Il voit les adresses Internet et une empreinte du code, jamais le code ni le contenu. Les membres voient ton pseudo, ton adresse Internet et la liste de tes maps. Seuls le port du jeu (UDP 7777) et cette liste leur sont accessibles. Aucun fichier ne passe d'un PC à l'autre.
-- Un pote enregistré voit ton pseudo et la liste de tes maps, celles de Steam comprises. Sur réseau local ou VPN, cette liste n'est pas chiffrée par l'appli.
+- Serveur entre amis : les PC se parlent directement, avec chiffrement (AES-128 et HMAC-SHA256). Un petit serveur (Cloudflare Workers) les met en contact ; le jeu passe directement entre vos PC. Il voit les adresses Internet et une empreinte du code, jamais le code ni le contenu. Les membres voient ton pseudo, ton adresse Internet et la liste de tes maps. Seuls le port du jeu (UDP 7777) et cette liste leur sont accessibles. Aucun fichier ne passe d'un PC à l'autre.
+- Un ami enregistré voit ton pseudo et, s'il la demande, la liste de tes maps, celles de Steam comprises. Elle est chiffrée : notre serveur ne peut pas la lire.
 - La liaison directe est chiffrée et authentifiée avec le secret du code de réseau (AES-CTR et HMAC-SHA256). Ce protocole est fait maison et n'a pas été audité. Donne les codes de réseau et d'ami seulement à tes potes.
 - L'appli contacte modifyapp.com pour la recherche, les téléchargements et les images, et GitHub au démarrage pour les mises à jour. La liaison directe demande ton adresse publique aux serveurs STUN de Google et Cloudflare. Aucune statistique n'est collectée.
 - Les réglages sont dans `%LocalAppData%\RlMapSync`.
