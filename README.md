@@ -1,6 +1,6 @@
 <img src="docs/logo.png" width="96" alt="">
 
-# RL Map Sync
+# RLsync
 
 Installe les maps custom de Rocket League et les synchronise avec tes potes, pour jouer ensemble avec [BakkesMod](https://bakkesmod.com) et Rocket Plugin. Fini les « Content mismatch (Error: 40) ».
 
@@ -38,11 +38,12 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 
 **Jouer ensemble**
 
-- **Ton serveur** : crée-le en un clic, donne ton code ou appelle tes amis. Tu acceptes chaque personne qui veut entrer (9 joueurs au plus). Rien à installer d'autre, pas de VPN.
+- **Ton serveur** : crée-le en un clic, donne ton code ou appelle tes amis. Tu acceptes chaque personne qui veut entrer (de 2 à 64 joueurs, au choix). Rien à installer d'autre, pas de VPN.
 - **L'hôte décide** : lui seul choisit les maps, l'ordre et les mutateurs. Il peut passer son rôle à quelqu'un (qui pourra le lui repasser), nommer des co-hôtes ou exclure un joueur. S'il ferme son serveur, il garde son code et sa file ; si son appli se coupe, un joueur prend le relais.
 - **Rejoindre** : les serveurs de tes amis et les serveurs publics sont sur la même page. L'appli prend les maps qui manquent sur modifyapp.com, puis entre dans le match, et suit l'hôte quand il change de map.
 - **Entre amis ou public** : un inconnu ne voit que le match, ni tes maps, ni tes amis, ni les autres joueurs.
 - **Amis** : un code de 8 chiffres par personne, toujours le même. Il faut encore accepter chaque demande.
+- **Events** : des serveurs annoncés par les créateurs, avec leurs maps et leurs mutateurs. Ils s'affichent en haut de **Rejoindre**.
 - **Même version pour tous** : l'appli refuse de rejoindre si vos versions sont différentes. Une mise à jour peut attendre, mais il la faut pour jouer en ligne.
 
 **Les matchs**
@@ -50,7 +51,7 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 - **File d'attente** : clique sur des maps pour les ajouter, fais-les glisser pour changer l'ordre. Le match suivant part tout seul. La file est gardée d'une fois à l'autre.
 - **Mutateurs** : chaque match a les siens, avec des préréglages et des conseils selon la map. Pendant un match, presque tout change en direct ; pour le reste, l'appli propose de relancer la map.
 - **Mutateurs par équipe** : boost, puissance du boost, taille des voitures et force de frappe, pour les bleus ou les orange. F8 les affiche par-dessus le jeu en « Sans bordure ».
-- **1 à 20 balles** : au-delà des choix du jeu, l'appli pose un petit plugin BakkesMod, `rlmapsync.dll`. Seul l'hôte en a besoin.
+- **1 à 20 balles** : au-delà des choix du jeu, l'appli pose un petit plugin BakkesMod, `rlmapsync.dll`. Il est installé chez l'hôte, et chez les autres seulement si l'hôte change la taille des voitures.
 - **Raccourci en jeu** : F7 affiche l'appli par-dessus Rocket League (en « Sans bordure »).
 
 **Les maps**
@@ -92,7 +93,9 @@ L'appli passe par l'accès RCON de BakkesMod, local et protégé par mot de pass
 - Serveur entre amis : les PC se parlent directement, avec chiffrement (AES-128 et HMAC-SHA256). Un petit serveur (Cloudflare Workers) les met en contact ; le jeu passe directement entre vos PC. Il voit les adresses Internet et une empreinte du code, jamais le code ni le contenu. Les membres voient ton pseudo, ton adresse Internet et la liste de tes maps. Seuls le port du jeu (UDP 7777) et cette liste leur sont accessibles. Aucun fichier ne passe d'un PC à l'autre.
 - Un ami enregistré voit ton pseudo et, s'il la demande, la liste de tes maps, celles de Steam comprises. Elle est chiffrée : notre serveur ne peut pas la lire.
 - La liaison directe est chiffrée et authentifiée avec le secret du code de réseau (AES-CTR et HMAC-SHA256). Ce protocole est fait maison et n'a pas été audité. Donne les codes de réseau et d'ami seulement à tes potes.
-- L'appli contacte modifyapp.com pour la recherche, les téléchargements et les images, et GitHub au démarrage pour les mises à jour. La liaison directe demande ton adresse publique aux serveurs STUN de Google et Cloudflare. Aucune statistique n'est collectée.
+- L'appli contacte modifyapp.com pour la recherche, les téléchargements et les images, et GitHub au démarrage pour les mises à jour. La liaison directe demande ton adresse publique aux serveurs STUN de Google et Cloudflare. 
+- L'appli compte combien de personnes l'utilisent : un numéro au hasard, ta version, ta langue et ton pays, sans pseudo ni adresse Internet. Elle prévient avant le premier envoi, et ça se coupe dans **Réglages**.
+- Un message envoyé avec **Signaler un bug ou proposer une idée** part avec ton pseudo, ta version de l'appli, celle de Windows et l'état du jeu. La fenêtre le montre avant l'envoi.
 - Les réglages sont dans `%LocalAppData%\RlMapSync`.
 
 ## Licence
