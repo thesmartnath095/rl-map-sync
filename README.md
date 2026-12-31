@@ -54,9 +54,11 @@ If your antivirus deletes the file or names a threat, do not force it: tell the 
 - **Appeler mes potes** : quand tu lances une map, tes potes connectés voient une fenêtre pour te rejoindre en un clic.
 - **Rejoindre sans avoir la map** : clique sur un pote du réseau. L'appli prend les maps qui manquent sur modifyapp.com, relance le jeu et rejoint. Elle suit aussi l'hôte quand il change de map.
 - **1 à 20 balles** : au-delà des choix du jeu (2, 4, 6), l'appli pose un petit plugin BakkesMod, `rlmapsync.dll`. Seul l'hôte en a besoin.
-- **File d'attente** : la map suivante se lance à la fin de la partie. L'onglet « File » permet de changer l'ordre, d'ajouter, de retirer et de modifier les mutateurs de chaque map. Les autres membres du réseau peuvent télécharger d'un clic toutes les maps de la file du host.
+- **File d'attente** : la map suivante se lance à la fin de la partie. Le bouton « File d'attente », en bas, permet de changer l'ordre, d'ajouter, de retirer et de modifier les mutateurs de chaque map. Les autres membres du réseau peuvent télécharger d'un clic toutes les maps de la file du host.
 - **Raccourci en jeu** : F7 affiche l'appli par-dessus Rocket League (en mode « Sans bordure »).
-- **Mutateurs par équipe** : F8 dans le jeu, même en plein écran, ouvre un petit menu par-dessus la partie. Boost, puissance du boost, taille des voitures et force de frappe se règlent séparément pour les bleus et les orange (hôte seulement).
+- **Mutateurs par équipe** : boost, puissance du boost, taille des voitures et force de frappe, séparément pour les bleus et les orange. F8 pendant la partie affiche ces réglages par-dessus le jeu en « Sans bordure » (hôte seulement).
+- **Fenêtre à ta taille** : glisse le bord des parties gauche et droite pour les élargir ou les rétrécir.
+- **Mutateurs visibles par tous** : clique sur un joueur qui héberge, ou sur une partie en ligne, pour voir son mode de jeu et ses mutateurs.
 - **Chercher dans tes maps** : une barre au-dessus de la liste (Ctrl+F) filtre pendant que tu écris.
 - **Vignettes ou liste** : tes maps et la recherche s'affichent avec leurs images, ou en liste.
 - **Maps Steam** : les maps workshop de ton compte Steam apparaissent toutes seules, et s'ajoutent au jeu en un clic. Tes potes les reçoivent si elles sont aussi sur modifyapp.com.
